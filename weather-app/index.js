@@ -20,7 +20,7 @@ async function fetchWeather () {
         document.getElementById("weather_info").innerHTML = `
         <h2> ${json.name} </h2>
         <p> 🌡️ temperature : ${json.main.temp} </p>
-        <p> 💧Humidity : ${json.main.humidity} % </p>
+        <p> 💧 Humidity : ${json.main.humidity} % </p>
         <p> 🤒 feels like : ${json.main.feels_like} </p>
          `
     } catch (error) {
